@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>绩效考核表填写工具</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="hero">
+      <p class="eyebrow">Chrome 本地工具</p>
+      <h1>绩效考核表填写</h1>
+      <p class="desc">上传 CSV，选择月份，在浏览器里直接生成并下载个人绩效考核表压缩包。</p>
+    </section>
+
+    <section class="panel">
+      <label class="field-label" for="csvFile">1. 上传 CSV 绩效数据</label>
+      <label class="upload" for="csvFile" id="uploadZone">
+        <input id="csvFile" type="file" accept=".csv">
+        <span class="upload-title" id="uploadTitle">点击选择 CSV 文件</span>
+        <span class="upload-meta" id="uploadMeta">支持 UTF-8 / GBK / GB18030</span>
+      </label>
+
+      <label class="field-label" for="monthSelect">2. 选择考核月份</label>
+      <select id="monthSelect" disabled>
+        <option value="">请先上传 CSV 文件</option>
+      </select>
+
+      <button id="generateBtn" class="primary" disabled>生成并下载 ZIP</button>
+
+      <div class="status" id="statusBox" aria-live="polite">
+        <p id="statusText">等待上传 CSV 文件。</p>
+      </div>
+    </section>
+
+    <section class="panel tips">
+      <p class="tips-title">安装与使用</p>
+      <ol>
+        <li>在 Chrome 打开 `chrome://extensions`。</li>
+        <li>打开右上角“开发者模式”。</li>
+        <li>点击“加载已解压的扩展程序”，选择当前扩展文件夹。</li>
+        <li>也可以直接把这个 `popup.html` 拖进 Chrome 标签页使用。</li>
+      </ol>
+    </section>
+  </main>
+
+  <script src="vendor/papaparse.min.js"></script>
+  <script src="vendor/jszip.min.js"></script>
+  <script src="vendor/exceljs.min.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

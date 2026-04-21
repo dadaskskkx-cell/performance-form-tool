@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "绩效考核表填写工具",
+  "version": "1.0.0",
+  "description": "上传 CSV 绩效数据，按月份批量生成个人绩效考核表 Excel。",
+  "action": {
+    "default_title": "绩效考核表填写工具",
+    "default_popup": "popup.html"
+  }
+}

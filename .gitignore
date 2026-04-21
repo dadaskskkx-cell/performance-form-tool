@@ -1,0 +1,8 @@
+.DS_Store
+.chrome-extension-deps/
+build/
+dist/
+__pycache__/
+*.pyc
+release/*
+!release/*.zip

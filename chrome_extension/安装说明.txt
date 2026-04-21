@@ -1,0 +1,19 @@
+绩效考核表填写工具 - Chrome 扩展安装说明
+
+方式一：作为 Chrome 扩展使用
+1. 解压压缩包。
+2. 打开 Chrome，访问 chrome://extensions
+3. 打开右上角“开发者模式”。
+4. 点击“加载已解压的扩展程序”。
+5. 选择解压后的 chrome_extension 文件夹。
+6. 点击浏览器右上角扩展图标，打开“绩效考核表填写工具”。
+
+方式二：直接作为本地网页使用
+1. 解压压缩包。
+2. 用 Chrome 打开 chrome_extension/popup.html
+3. 上传 CSV 后直接生成下载。
+
+说明
+- 这个版本完全在浏览器本地处理，不依赖 macOS 可执行文件。
+- 上传的 CSV 不会发到服务器。
+- 当前功能适用于 Apple 芯片和 Intel Mac，只要能运行 Chrome 即可。
